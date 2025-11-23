@@ -1,0 +1,16 @@
+[package]
+name = "rust-cli-project"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "file-manager"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.100"
+chrono = "0.4.42"
+clap = { version = "4.5.53", features = ["derive"] }
+colored = "3.0.0"
+dialoguer = "0.12.0"
+indicatif = "0.18.3"
